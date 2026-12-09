@@ -2,7 +2,7 @@
 layout: page
 title: Cassie Balancing
 description: A hierarchical force control pipeline for external disturbance rejection using QP-based force distribution.
-img: assets/img/cassie.jpg
+img: assets/img/cassie.png
 importance: 1
 category: coursework
 related_publications: false
@@ -14,9 +14,9 @@ We developed a force-based balancing controller for the Cassie robot that combin
 
 
 
-<div class="row mt-3">
-    <div class="col-sm mt-3 mt-md-0">
-        {% include video.liquid path="assets/video/cassie_edit.mp4" class="img-fluid rounded z-depth-1" controls=true autoplay=true %}
+<div class="media-row">
+    <div class="media-col">
+        {% include video.liquid path="assets/video/cassie_edit.mp4" controls=true autoplay=true %}
     </div>
 </div>
 <div class="caption">

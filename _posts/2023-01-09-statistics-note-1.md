@@ -14,7 +14,7 @@ This is the 1st note based on *[Linear Algebra And Learning From Data](https://m
 ---
 
 ### 1.Big picture
-<center><img src='/assets/img/statistics1.png'></center>
+![Big picture of statistics](/assets/img/statistics1.png)
 
 When an ouput is predicted, we need its probability. When that output is measured,we need its statistics.
 

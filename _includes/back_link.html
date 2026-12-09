@@ -1,0 +1,8 @@
+{%- if page.collection == "projects" -%}
+  {%- assign back = "/projects.html" -%}
+{%- elsif page.collection == "posts" -%}
+  {%- assign back = "/notes.html" -%}
+{%- else -%}
+  {%- assign back = "/" -%}
+{%- endif -%}
+<a href="{{ back | relative_url }}">{{ site.theme_config.back_home_text }}</a>

@@ -2,15 +2,15 @@
 layout: page
 title: Quadruped Backflip
 description: Implementing a dynamic backflip maneuver using phase-based trajectory tracking and yaw-invariant rewards.
-img: assets/img/go1_backflip.jpg
+img: assets/img/go1_backflip.png
 importance: 2
 category: coursework
 related_publications: false
 ---
 
-<div class="row mt-3">
-    <div class="col-sm mt-3 mt-md-0">
-        {% include video.liquid path="assets/video/go1_backflip.mp4" class="img-fluid rounded z-depth-1" controls=true autoplay=true %}
+<div class="media-row">
+    <div class="media-col">
+        {% include video.liquid path="assets/video/go1_backflip.mp4" controls=true autoplay=true %}
     </div>
 </div>
 <div class="caption">

@@ -7,9 +7,9 @@ importance: 2
 category: robotics
 related_publications: false
 ---
-<div class="row mt-3">
-    <div class="col-sm mt-3 mt-md-0">
-        {% include video.liquid path="assets/video/grasp.mp4" class="img-fluid rounded z-depth-1" controls=true autoplay=true %}
+<div class="media-row">
+    <div class="media-col">
+        {% include video.liquid path="assets/video/grasp.mp4" controls=true autoplay=true %}
     </div>
 </div>
 <div class="caption">
@@ -24,9 +24,9 @@ This project focuses on **robot manipulation** tasks and the **Sim-to-Real trans
 
 - **Robot Transformer-2 (RT-2)**:
 
-<div class="row">
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/r1.png" title="example image" class="img-fluid rounded z-depth-1" %}
+<div class="media-row">
+    <div class="media-col">
+        {% include figure.liquid path="assets/img/r1.png" title="example image" %}
     </div>
 </div>
 <div class="caption">
@@ -44,9 +44,9 @@ This project focuses on **robot manipulation** tasks and the **Sim-to-Real trans
 - **Instruction**:  
   *“What should the robot do to grab the nut and screw it onto a bolt?”*  
 
-<div class="row">
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/r6.png" title="example image" class="img-fluid rounded z-depth-1" %}
+<div class="media-row">
+    <div class="media-col">
+        {% include figure.liquid path="assets/img/r6.png" title="example image" %}
     </div>
 </div>
 <div class="caption">
@@ -62,9 +62,9 @@ Features:
 - Assets: **Massive 3D object library**  
 - Advantage: Generate **synthetic training data** at scale.  
 
-<div class="row">
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/r3.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
+<div class="media-row">
+    <div class="media-col">
+        {% include figure.liquid path="assets/img/r3.jpg" title="example image" %}
     </div>
 </div>
 <div class="caption">
@@ -73,9 +73,9 @@ Features:
 
 - We designed its trajectory and collected two views for training.
 
-<div class="row mt-3">
-    <div class="col-sm mt-3 mt-md-0">
-        {% include video.liquid path="assets/video/r2.mp4" class="img-fluid rounded z-depth-1" controls=true autoplay=true %}
+<div class="media-row">
+    <div class="media-col">
+        {% include video.liquid path="assets/video/r2.mp4" controls=true autoplay=true %}
     </div>
 </div>
 <div class="caption">
@@ -98,9 +98,9 @@ Features:
   - Cloud computation
   - Robot Operating System(ROS) for transmission
 
-<div class="row">
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/r7.png" title="example image" class="img-fluid rounded z-depth-1" %}
+<div class="media-row">
+    <div class="media-col">
+        {% include figure.liquid path="assets/img/r7.png" title="example image" %}
     </div>
 </div>
 <div class="caption">
@@ -117,15 +117,15 @@ Features:
 ---
 
 ## 6. Failure Cases
-<div class="row mt-3">
-    <div class="col-sm mt-3 mt-md-0">
-        {% include video.liquid path="assets/video/241203_132741_0_Fail.mp4" class="img-fluid rounded z-depth-1" controls=true autoplay=false %}
+<div class="media-row">
+    <div class="media-col">
+        {% include video.liquid path="assets/video/241203_132741_0_Fail.mp4" controls=true autoplay=false %}
     </div>
-    <div class="col-sm mt-3 mt-md-0">
-        {% include video.liquid path="/assets/video/241202_163350_0_Fail.mp4" class="img-fluid rounded z-depth-1" controls=true autoplay=false %}
+    <div class="media-col">
+        {% include video.liquid path="/assets/video/241202_163350_0_Fail.mp4" controls=true autoplay=false %}
     </div>
-    <div class="col-sm mt-3 mt-md-0">
-        {% include video.liquid path="/assets/video/241202_163736_1_Fail.mp4" class="img-fluid rounded z-depth-1" controls=true autoplay=false %}
+    <div class="media-col">
+        {% include video.liquid path="/assets/video/241202_163736_1_Fail.mp4" controls=true autoplay=false %}
     </div>
 </div>
 <div class="caption">

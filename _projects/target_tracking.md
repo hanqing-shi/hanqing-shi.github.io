@@ -2,7 +2,7 @@
 layout: page
 title: Target Tracking
 description: A two-DOF laser workbench tracking moving targets.
-img: assets/img/tracking1.jpg
+img: assets/img/tracking1.png
 importance: 3
 category: coursework
 related_publications: false
@@ -10,9 +10,9 @@ related_publications: false
 
 We designed image processing and control algorithms for a two-degree-of-freedom laser workbench equipped with a monocular camera, enabling stepper motor control for target identification and tracking.
 
-<div class="row mt-3">
-    <div class="col-sm mt-3 mt-md-0">
-        {% include video.liquid path="assets/video/Target_Identification_and_Tracking_System.mp4" class="img-fluid rounded z-depth-1" controls=true autoplay=true %}
+<div class="media-row">
+    <div class="media-col">
+        {% include video.liquid path="assets/video/Target_Identification_and_Tracking_System.mp4" controls=true autoplay=true %}
     </div>
 </div>
 <div class="caption">
@@ -27,15 +27,15 @@ We designed **image processing** and **control algorithms** for a two-degree-of-
 - Controlled by **stepper motors**.  
 - Objective: **Target identification and tracking** of moving objects.  
 
-<div class="row">
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/tracking1.png" title="example image" class="img-fluid rounded z-depth-1" %}
+<div class="media-row">
+    <div class="media-col">
+        {% include figure.liquid path="assets/img/tracking1.png" title="example image" %}
     </div>
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/tracking2.png" title="example image" class="img-fluid rounded z-depth-1" %}
+    <div class="media-col">
+        {% include figure.liquid path="assets/img/tracking2.png" title="example image" %}
     </div>
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/tracking3.png" title="example image" class="img-fluid rounded z-depth-1" %}
+    <div class="media-col">
+        {% include figure.liquid path="assets/img/tracking3.jpg" title="example image" %}
     </div>
 </div>
 <div class="caption">
@@ -53,9 +53,9 @@ We designed **image processing** and **control algorithms** for a two-degree-of-
 
 ### 3.1 Basic Inverse Kinematics
 
-<div class="row">
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/tracking4.png" title="example image" class="img-fluid rounded z-depth-1" %}
+<div class="media-row">
+    <div class="media-col">
+        {% include figure.liquid path="assets/img/tracking4.png" title="example image" %}
     </div>
 </div>
 <div class="caption">
@@ -85,9 +85,9 @@ where
 
 ### 4.2 Function Fitting (Chosen Method)
 
-<div class="row">
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/tracking5.png" title="example image" class="img-fluid rounded z-depth-1" %}
+<div class="media-row">
+    <div class="media-col">
+        {% include figure.liquid path="assets/img/tracking5.png" title="example image" %}
     </div>
 </div>
 <div class="caption">

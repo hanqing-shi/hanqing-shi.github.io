@@ -45,7 +45,7 @@ $$
 Asymptotically normal:  
 
 $$
-sqrt{n}(\hat{\theta}_n-\theta)\to N(0,\sigma^2)
+\sqrt{n}(\hat{\theta}_n-\theta)\to N(0,\sigma^2)
 $$  
 
 #### Bias of an estimator

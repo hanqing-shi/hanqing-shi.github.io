@@ -16,9 +16,9 @@ This is the 3rd note based on  *[Linear Algebra And Learning From Data](https://
 
 ### The Big Picture
 
-<div class="row mt-3">
-  <div class="col-sm mt-3 mt-md-0">
-    {% include figure.liquid path="assets/img/Bigpic.jpg" class="img-fluid rounded z-depth-1" %}
+<div class="media-row">
+  <div class="media-col">
+    {% include figure.liquid path="assets/img/Bigpic.png" %}
   </div>
 </div>
 
@@ -35,9 +35,9 @@ Many applications lead to **unsolvable** linear equations $Ax=b$. The least squa
 
 Recall from four subspaces
 
-<div class="row mt-3">
-  <div class="col-sm mt-3 mt-md-0">
-    {% include figure.liquid path="assets/img/foursubspaces.jpg" class="img-fluid rounded z-depth-1" %}
+<div class="media-row">
+  <div class="media-col">
+    {% include figure.liquid path="assets/img/foursubspaces.png" %}
   </div>
 </div>
 
@@ -48,9 +48,9 @@ We conclude:
 - $A$: Row space to column space  
 - $A^+$: Column space to row space  
 
-<div class="row mt-3">
-  <div class="col-sm mt-3 mt-md-0">
-    {% include figure.liquid path="assets/img/A.jpg" class="img-fluid rounded z-depth-1" %}
+<div class="media-row">
+  <div class="media-col">
+    {% include figure.liquid path="assets/img/A.png" %}
   </div>
 </div>
 

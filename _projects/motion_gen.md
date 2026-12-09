@@ -20,9 +20,9 @@ Stage 1 uses a command-conditioned **Motion Generation** model from human motion
 
 Stage 2 uses **RL-based Motion Tracking** to convert those generated trajectories into dynamically feasible motor control, while eliminating the artifact produced by previous stage. 
 
-<div class="row">
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/overview.png" title="Project overview" class="img-fluid rounded z-depth-1" %}
+<div class="media-row">
+    <div class="media-col">
+        {% include figure.liquid path="assets/img/overview.png" title="Project overview" %}
     </div>
 </div>
 <div class="caption">
@@ -32,9 +32,9 @@ Stage 2 uses **RL-based Motion Tracking** to convert those generated trajectorie
 The pipeline bridges the gap between Mocap data and dynamically feasible **real-time**, **joystick-based** control.
 
 
-<div class="row mt-3">
-    <div class="col-sm mt-3 mt-md-0">
-        {% include video.liquid path="assets/video/Proposed Method vs. Velocity Tracking RL.mp4" class="img-fluid rounded z-depth-1" controls=true autoplay=true %}
+<div class="media-row">
+    <div class="media-col">
+        {% include video.liquid path="assets/video/proposed_vs_velocity_tracking.mp4" controls=true autoplay=true %}
     </div>
 </div>
 <div class="caption">
@@ -43,9 +43,9 @@ The pipeline bridges the gap between Mocap data and dynamically feasible **real-
 
 ## Stage 1: Motion Generation
 
-<div class="row mt-3">
-    <div class="col-sm mt-3 mt-md-0">
-        {% include video.liquid path="assets/video/motion_gen_video.mp4" class="img-fluid rounded z-depth-1" controls=true autoplay=true %}
+<div class="media-row">
+    <div class="media-col">
+        {% include video.liquid path="assets/video/motion_gen_video.mp4" controls=true autoplay=true %}
     </div>
 </div>
 <div class="caption">

@@ -2,7 +2,7 @@
 layout: page
 title: Image Super-Resolution
 description: Super-resolution weighting method with meta-Learning.
-img: assets/img/s1.jpg
+img: assets/img/s1.png
 importance: 2
 category: research
 related_publications: false
@@ -15,9 +15,9 @@ related_publications: false
   - `240×240 → 480×480`  
   - `240×240 → 960×960`
 
-<div class="row">
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/s1.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
+<div class="media-row">
+    <div class="media-col">
+        {% include figure.liquid path="assets/img/s1.png" title="example image" %}
     </div>
 </div>
 <div class="caption">
@@ -29,9 +29,9 @@ related_publications: false
   - **High frequency part** → Hard to recover, but less frequent.  
   - **Low frequency part** → Easy to recover, but dominant.  
 
-<div class="row">
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/s2.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
+<div class="media-row">
+    <div class="media-col">
+        {% include figure.liquid path="assets/img/s2.png" title="example image" %}
     </div>
 </div>
 <div class="caption">
@@ -53,9 +53,9 @@ related_publications: false
   - A Fully Convolutional Network (FCN) produces a **Weight Map** with the same size as the Loss Map.  
   - **Sigmoid + Normalization** → Interpreted as probabilities.  
 
-<div class="row">
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/s3.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
+<div class="media-row">
+    <div class="media-col">
+        {% include figure.liquid path="assets/img/s3.png" title="example image" %}
     </div>
 </div>
 <div class="caption">
@@ -67,9 +67,9 @@ related_publications: false
   - We define a **meta-dataset** (few-shot LR-HR pairs).  
   - Instead of using explicit meta-gradients, we **use weights** to guide learning.  
 
-<div class="row">
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/s4.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
+<div class="media-row">
+    <div class="media-col">
+        {% include figure.liquid path="assets/img/s4.png" title="example image" %}
     </div>
 </div>
 <div class="caption">
@@ -77,9 +77,9 @@ related_publications: false
 </div>
 
 ### 3.3 Similarity and Objective
-<div class="row">
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/s7.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
+<div class="media-row">
+    <div class="media-col">
+        {% include figure.liquid path="assets/img/s7.png" title="example image" %}
     </div>
 </div>
 <div class="caption">
@@ -88,12 +88,12 @@ related_publications: false
 - If a weight contributes to better performance (**more reward**), we increase its magnitude.  
 - Reward is defined by **similarity of gradients**.  
 
-<div class="row">
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/s5.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
+<div class="media-row">
+    <div class="media-col">
+        {% include figure.liquid path="assets/img/s5.png" title="example image" %}
     </div>
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/s6.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
+    <div class="media-col">
+        {% include figure.liquid path="assets/img/s6.png" title="example image" %}
     </div>
 </div>
 <div class="caption">
