@@ -15,12 +15,12 @@
 <meta property="og:url" content="https://hanqing-shi.github.io/projects/motion_gen/" />
 <meta property="og:site_name" content="Hanqing Shi" />
 <meta property="og:type" content="article" />
-<meta property="article:published_time" content="2026-12-09T23:32:00+00:00" />
-<meta property="article:modified_time" content="2026-12-09T23:32:00+00:00" />
+<meta property="article:published_time" content="2026-12-11T23:44:39+00:00" />
+<meta property="article:modified_time" content="2026-12-11T23:44:39+00:00" />
 <meta name="twitter:card" content="summary" />
 <meta name="twitter:title" content="Motion Generation" />
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Hanqing Shi"},"dateModified":"2026-12-09T23:32:00+00:00","datePublished":"2026-12-09T23:32:00+00:00","description":"This project presents a two-stage pipeline for generating natural, human-like locomotion with real-time joystick control for the Unitree G1 humanoid robot.","headline":"Motion Generation","mainEntityOfPage":{"@type":"WebPage","@id":"https://hanqing-shi.github.io/projects/motion_gen/"},"url":"https://hanqing-shi.github.io/projects/motion_gen/"}</script>
+{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Hanqing Shi"},"dateModified":"2026-12-11T23:44:39+00:00","datePublished":"2026-12-11T23:44:39+00:00","description":"This project presents a two-stage pipeline for generating natural, human-like locomotion with real-time joystick control for the Unitree G1 humanoid robot.","headline":"Motion Generation","mainEntityOfPage":{"@type":"WebPage","@id":"https://hanqing-shi.github.io/projects/motion_gen/"},"url":"https://hanqing-shi.github.io/projects/motion_gen/"}</script>
 <!-- End Jekyll SEO tag -->
 <link type="application/atom+xml" rel="alternate" href="https://hanqing-shi.github.io/feed.xml" title="Hanqing Shi" /><link rel="shortcut icon" type="image/png" href="/assets/img/robot.png" />
   <link rel="stylesheet" href="/assets/css/main.css" /><script>
@@ -47,6 +47,15 @@
   <h1 id="generating-human-priors-for-mimic-control">Generating Human Priors for Mimic Control</h1>
 
 <p>Keywords: Humanoid Locomotion, Motion Generation, Motion Tracking, Reinforcement Learning, Sim-to-Real</p>
+
+<div class="media-row">
+    <div class="media-col">
+        <figure class="media" style="max-width: 360px; margin: 0 auto;"><video preload="metadata" playsinline="" autoplay="" muted="" loop=""><source src="/assets/video/g1_real_deploy.mp4" type="video/mp4" /><a href="/assets/video/g1_real_deploy.mp4">Download the video</a></video></figure>
+    </div>
+</div>
+<div class="caption">
+    Real-world deployment on the Unitree G1.
+</div>
 
 <h2 id="project-overview">Project Overview</h2>
 
@@ -114,7 +123,7 @@
   <li><strong>Real-Time Inference and Visualization</strong>: Capable of processing joystick inputs instantly to generate responsive motion in real time with low latency. Integrated with the <strong><a href="https://rerun.io/">Rerun SDK</a></strong> for real-time visualization of the robot’s trajectory.</li>
 </ul>
 
-<h2 id="stage-2-motion-tracking-code-coming-soon">Stage 2: Motion Tracking (Code Coming Soon)</h2>
+<h2 id="stage-2-motion-tracking">Stage 2: Motion Tracking</h2>
 
 <p>Kinematic trajectories alone are insufficient for real-robot deployment. To obtain <strong>dynamically feasible</strong> behavior under complex physical interactions, we use RL-based motion tracking to translate generated trajectories into executable motor control.</p>
 
@@ -135,69 +144,9 @@
 <p>\(o_t=[V_{t}, \nu_{imu}, \theta-\theta_0, \dot{\theta}, a_{last}]\)
 \(O_t = [o_{t-H+1}, \dots, o_t]\)</p>
 
-<h2 id="code-structure">Code Structure</h2>
-<ul>
-  <li><code class="language-plaintext highlighter-rouge">model/dataset.py</code>: Dataset loader and normalization utilities.</li>
-  <li><code class="language-plaintext highlighter-rouge">model/inference_rt.py</code>: Real-time autoregressive inference with joystick input and visualization.</li>
-  <li><code class="language-plaintext highlighter-rouge">model/joystick.py</code>: Joystick input interface.</li>
-  <li><code class="language-plaintext highlighter-rouge">model/models.py</code>: Motion generation model definitions.</li>
-  <li><code class="language-plaintext highlighter-rouge">model/rerun_visualize.py</code>: Rerun-based robot visualization utilities.</li>
-  <li><code class="language-plaintext highlighter-rouge">model/train.py</code>: Training entry point for the motion generator.</li>
-</ul>
+<h2 id="code">Code</h2>
 
-<h2 id="dataset-preparation">Dataset Preparation</h2>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>dataset/
-├── data_joint/
-│   ├── walk/
-│   └── run/
-├── data_feature/
-│   ├── walk/
-│   └── run/
-├── data_label/
-│   ├── walk/
-│   └── run/
-├── g1_retargeted_dataset/
-└── extract_features_labels.py
-</code></pre></div></div>
-
-<p>Each folder under <code class="language-plaintext highlighter-rouge">data_*</code> is organized by motion type, such as <code class="language-plaintext highlighter-rouge">walk/</code> and <code class="language-plaintext highlighter-rouge">run/</code>.</p>
-
-<ol>
-  <li>Download the <strong><a href="https://huggingface.co/datasets/lvhaidong/LAFAN1_Retargeting_Dataset">LAFAN1 Retargeting Dataset</a></strong> to <code class="language-plaintext highlighter-rouge">dataset/g1_retargeted_dataset/</code>.</li>
-  <li>Manually clip locomotion segments from <code class="language-plaintext highlighter-rouge">dataset/g1_retargeted_dataset/</code> into <code class="language-plaintext highlighter-rouge">dataset/data_joint/</code> under the appropriate motion type subfolder (e.g., <code class="language-plaintext highlighter-rouge">walk/</code>, <code class="language-plaintext highlighter-rouge">run/</code>).</li>
-  <li>Run <code class="language-plaintext highlighter-rouge">dataset/extract_features_labels.py</code> to extract the motion representation into <code class="language-plaintext highlighter-rouge">dataset/data_feature/</code> and the joystick command labels into <code class="language-plaintext highlighter-rouge">dataset/data_label/</code>.</li>
-</ol>
-
-<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>python dataset/extract_features_labels.py
-</code></pre></div></div>
-
-<h2 id="usage">Usage</h2>
-
-<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git clone https://github.com/hanqing-shi/Humanoids-Motion-Generation.git
-<span class="nb">cd </span>Humanoids-Motion-Generation
-</code></pre></div></div>
-
-<p>Install <a href="https://docs.astral.sh/uv/">uv</a>:</p>
-
-<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>curl <span class="nt">-LsSf</span> https://astral.sh/uv/install.sh | sh
-</code></pre></div></div>
-
-<p>All scripts are run from the repository root using <code class="language-plaintext highlighter-rouge">uv run</code>, which automatically installs dependencies on first use.</p>
-
-<h3 id="training">Training</h3>
-
-<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>uv run python model/train.py <span class="nt">--config</span> config.yaml
-</code></pre></div></div>
-
-<h3 id="real-time-inference">Real-Time Inference</h3>
-
-<p>Requires a connected joystick and the <a href="https://rerun.io/">Rerun SDK</a> for visualization.</p>
-
-<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>uv run python model/inference_rt.py <span class="nt">--config</span> config.yaml
-</code></pre></div></div>
-
-<p>The Rerun viewer will open automatically. Use the joystick to command the robot in real time.</p>
+<p>Code, dataset preparation and usage instructions are on GitHub: <a href="https://github.com/hanqing-shi/Humanoids-Motion-Generation">hanqing-shi/Humanoids-Motion-Generation</a>.</p>
 
 <h2 id="references">References</h2>
 
