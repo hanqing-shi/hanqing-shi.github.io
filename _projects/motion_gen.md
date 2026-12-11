@@ -12,6 +12,15 @@ related_publications: false
 
 Keywords: Humanoid Locomotion, Motion Generation, Motion Tracking, Reinforcement Learning, Sim-to-Real
 
+<div class="media-row">
+    <div class="media-col">
+        {% include video.liquid path="assets/video/g1_real_deploy.mp4" autoplay=true width="360px" %}
+    </div>
+</div>
+<div class="caption">
+    Real-world deployment on the Unitree G1.
+</div>
+
 ## Project Overview
 
 This project presents a two-stage pipeline for generating **natural, human-like** locomotion with **real-time joystick control** for the **Unitree G1 humanoid robot**. 
@@ -66,7 +75,7 @@ $$S_{t:t+20} = f(S_{t-10:t}, V_{t:t+20})$$
 
 - **Real-Time Inference and Visualization**: Capable of processing joystick inputs instantly to generate responsive motion in real time with low latency. Integrated with the **[Rerun SDK](https://rerun.io/)** for real-time visualization of the robot's trajectory.
 
-## Stage 2: Motion Tracking (Code Coming Soon)
+## Stage 2: Motion Tracking
 
 Kinematic trajectories alone are insufficient for real-robot deployment. To obtain **dynamically feasible** behavior under complex physical interactions, we use RL-based motion tracking to translate generated trajectories into executable motor control.
 
@@ -85,71 +94,9 @@ The final observation is:
 $$o_t=[V_{t}, \nu_{imu}, \theta-\theta_0, \dot{\theta}, a_{last}]$$
 $$O_t = [o_{t-H+1}, \dots, o_t]$$
 
-## Code Structure
-- `model/dataset.py`: Dataset loader and normalization utilities.
-- `model/inference_rt.py`: Real-time autoregressive inference with joystick input and visualization.
-- `model/joystick.py`: Joystick input interface.
-- `model/models.py`: Motion generation model definitions.
-- `model/rerun_visualize.py`: Rerun-based robot visualization utilities.
-- `model/train.py`: Training entry point for the motion generator.
+## Code
 
-## Dataset Preparation
-
-```text
-dataset/
-├── data_joint/
-│   ├── walk/
-│   └── run/
-├── data_feature/
-│   ├── walk/
-│   └── run/
-├── data_label/
-│   ├── walk/
-│   └── run/
-├── g1_retargeted_dataset/
-└── extract_features_labels.py
-```
-
-Each folder under `data_*` is organized by motion type, such as `walk/` and `run/`.
-
-1. Download the **[LAFAN1 Retargeting Dataset](https://huggingface.co/datasets/lvhaidong/LAFAN1_Retargeting_Dataset)** to `dataset/g1_retargeted_dataset/`.
-2. Manually clip locomotion segments from `dataset/g1_retargeted_dataset/` into `dataset/data_joint/` under the appropriate motion type subfolder (e.g., `walk/`, `run/`).
-3. Run `dataset/extract_features_labels.py` to extract the motion representation into `dataset/data_feature/` and the joystick command labels into `dataset/data_label/`.
-
-```bash
-python dataset/extract_features_labels.py
-```
-
-## Usage
-
-```bash
-git clone https://github.com/hanqing-shi/Humanoids-Motion-Generation.git
-cd Humanoids-Motion-Generation
-```
-
-Install [uv](https://docs.astral.sh/uv/):
-
-```bash
-curl -LsSf https://astral.sh/uv/install.sh | sh
-```
-
-All scripts are run from the repository root using `uv run`, which automatically installs dependencies on first use.
-
-### Training
-
-```bash
-uv run python model/train.py --config config.yaml
-```
-
-### Real-Time Inference
-
-Requires a connected joystick and the [Rerun SDK](https://rerun.io/) for visualization.
-
-```bash
-uv run python model/inference_rt.py --config config.yaml
-```
-
-The Rerun viewer will open automatically. Use the joystick to command the robot in real time.
+Code, dataset preparation and usage instructions are on GitHub: [hanqing-shi/Humanoids-Motion-Generation](https://github.com/hanqing-shi/Humanoids-Motion-Generation).
 
 ## References
 

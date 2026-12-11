@@ -7,11 +7,11 @@ math: false
 
 <img class="profile" src="{{ '/assets/img/IMG_0931.jpg' | relative_url }}" alt="Hanqing Shi">
 
-I'm a Data Analyst at [NVIDIA](https://www.nvidia.com/), where I work on agentic data curation for autonomous driving.
+I'm a Data Analyst at NVIDIA, where I work on agentic data curation for autonomous driving.
 
-I received my Master's degree in Mechanical Engineering from the [University of California, Berkeley](https://www.berkeley.edu/), where I specialized in control of robotic and autonomous systems. Before that, I earned my Bachelor's degree in Robotics Engineering from the [University of Electronic Science and Technology of China](https://en.uestc.edu.cn/) (UESTC).
+I received my Master's degree in Mechanical Engineering from the [University of California, Berkeley](https://www.berkeley.edu/). At Berkeley, I worked on [humanoid robots]({{ '/projects/motion_gen.html' | relative_url }}) in the [Hybrid Robotics Lab](https://hybrid-robotics.berkeley.edu/). Before that, I earned my Bachelor's degree in Robotics Engineering from the [University of Electronic Science and Technology of China](https://en.uestc.edu.cn/) (UESTC).
 
-My interests are in robotics, with experience in robot manipulation, simulation, sim-to-real transfer, reinforcement learning, and vision-language-action (VLA) models. Some of this work is on [my projects page]({{ '/projects.html' | relative_url }}).
+My interests are in robotics, with experience in robot manipulation, locomotion, simulation, sim-to-real transfer, reinforcement learning, and vision-language-action (VLA) models.
 
 ## More Information
 
