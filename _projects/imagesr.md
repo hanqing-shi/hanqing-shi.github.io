@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Image Super-Resolution
-description: Super-resolution weighting method with meta-Learning.
+description: Image Super-Resolution with Meta-Learning.
 img: assets/img/s1.png
 importance: 2
 year: 2023

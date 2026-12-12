@@ -3,7 +3,7 @@ layout: page
 title: RT-2 model trained in Isaac Sim
 description: We constructed a contact-rich manipulation task in Isaac Sim simulator and trained the RT-2 model.
 img: assets/img/r9.png
-importance: 2
+importance: 3
 year: 2024
 category: robotics
 related_publications: false
