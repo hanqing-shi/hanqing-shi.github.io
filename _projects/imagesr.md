@@ -4,6 +4,7 @@ title: Image Super-Resolution
 description: Super-resolution weighting method with meta-Learning.
 img: assets/img/s1.png
 importance: 2
+year: 2023
 category: research
 related_publications: false
 ---

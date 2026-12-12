@@ -1,10 +1,11 @@
 ---
 layout: page
 title: Humanoid Balancing
-description: Training Unitree G1 to withstand external disturbance using Reinforcement Learning in MuJoCo.
+description: Training Unitree G1 to withstand external disturbance in Mjlab.
 img: assets/img/rl_g1.png
-importance: 1
-category: coursework
+importance: 5
+year: 2025
+category: robotics
 related_publications: false
 ---
 ## Overview

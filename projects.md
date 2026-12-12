@@ -11,7 +11,7 @@ math: false
 <h2>{{ category | capitalize }}</h2>
 <ul>
 {%- for p in projects %}
-  <li>{{ p.title }} — {{ p.description }} — <a href="{{ p.url | relative_url }}">Read</a></li>
+  <li>{{ p.title }}{% if p.year %} <em>({{ p.year }})</em>{% endif %} — {{ p.description }} — <a href="{{ p.url | relative_url }}">Read</a></li>
 {%- endfor %}
 </ul>
 {%- endif %}

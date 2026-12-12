@@ -3,8 +3,9 @@ layout: page
 title: Target Tracking
 description: A two-DOF laser workbench tracking moving targets.
 img: assets/img/tracking1.png
-importance: 3
-category: coursework
+importance: 8
+year: Undergrad
+category: robotics
 related_publications: false
 ---
 

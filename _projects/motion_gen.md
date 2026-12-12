@@ -1,9 +1,10 @@
 ---
 layout: page
 title: Motion Generation
-description: This project presents a two-stage pipeline for generating natural, human-like locomotion with real-time joystick control for the Unitree G1 humanoid robot. 
+description: Generating natural, human-like motion conditioned on velocity commands for the Unitree G1 humanoid robot. 
 img: assets/img/overview.png
-importance: 1
+importance: 2
+year: 2026
 category: robotics
 related_publications: false
 ---

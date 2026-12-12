@@ -3,8 +3,9 @@ layout: page
 title: 6-DOF Robotic Arm Sorting
 description: Pick and place task based on image processing and inverse kinematics.
 img: assets/img/sorting1.png
-importance: 3
-category: coursework
+importance: 7
+year: Undergrad
+category: robotics
 related_publications: false
 ---
 

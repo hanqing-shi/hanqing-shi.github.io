@@ -31,7 +31,7 @@ theme_config:
   lowercase_titles: true
 
 # project categories, in the order shown on the home page
-project_categories: [robotics, research, coursework]
+project_categories: [robotics, research]
 
 markdown: kramdown
 kramdown:
