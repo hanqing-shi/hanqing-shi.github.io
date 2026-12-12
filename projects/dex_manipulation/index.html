@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <title>Dexterous Manipulation from Human Demonstrations | Hanqing Shi</title><!-- Begin Jekyll SEO tag v2.9.1 -->
+<meta name="generator" content="Jekyll v4.4.1" />
+<meta property="og:title" content="Dexterous Manipulation from Human Demonstrations" />
+<meta name="author" content="Hanqing Shi" />
+<meta property="og:locale" content="en" />
+<meta name="description" content="Turning a human demonstration into a dexterous skill." />
+<meta name="twitter:description" property="og:description" content="Turning a human demonstration into a dexterous skill." />
+<link rel="canonical" href="https://hanqing-shi.github.io/projects/dex_manipulation/" />
+<meta property="og:url" content="https://hanqing-shi.github.io/projects/dex_manipulation/" />
+<meta property="og:site_name" content="Hanqing Shi" />
+<meta property="og:type" content="article" />
+<meta property="article:published_time" content="2026-12-12T21:29:38+00:00" />
+<meta property="article:modified_time" content="2026-12-12T21:29:38+00:00" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="Dexterous Manipulation from Human Demonstrations" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Hanqing Shi"},"dateModified":"2026-12-12T21:29:38+00:00","datePublished":"2026-12-12T21:29:38+00:00","description":"Turning a human demonstration into a dexterous skill.","headline":"Dexterous Manipulation from Human Demonstrations","mainEntityOfPage":{"@type":"WebPage","@id":"https://hanqing-shi.github.io/projects/dex_manipulation/"},"url":"https://hanqing-shi.github.io/projects/dex_manipulation/"}</script>
+<!-- End Jekyll SEO tag -->
+<link type="application/atom+xml" rel="alternate" href="https://hanqing-shi.github.io/feed.xml" title="Hanqing Shi" /><link rel="shortcut icon" type="image/png" href="/assets/img/robot.png" />
+  <link rel="stylesheet" href="/assets/css/main.css" /><script>
+  window.MathJax = {
+    tex: {
+      tags: "ams",
+      inlineMath: [["$", "$"], ["\\(", "\\)"]],
+      displayMath: [["$$", "$$"], ["\\[", "\\]"]],
+      processEscapes: true
+    },
+    options: { skipHtmlTags: ["script", "noscript", "style", "textarea", "pre", "code"] }
+  };
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js"></script>
+</head>
+<body a="auto">
+    <main class="page-content" aria-label="Content">
+      <div class="w">
+        <a href="/projects.html">..</a>
+<article>
+  <h1>Dexterous Manipulation from Human Demonstrations</h1>
+  <p class="lede">Turning a human demonstration into a dexterous skill.</p>
+
+  <p>Keywords: Dexterous Manipulation, Motion Retargeting, Reinforcement Learning, Goal-Conditioned Policy</p>
+
+<div class="media-row">
+    <div class="media-col">
+        <figure class="media"><video preload="metadata" playsinline="" autoplay="" muted="" loop=""><source src="/assets/video/dex_grasp_pour.mp4" type="video/mp4" /><a href="/assets/video/dex_grasp_pour.mp4">Download the video</a></video></figure>
+    </div>
+</div>
+<div class="caption">
+    Stage I: five-finger grasp and pour.
+</div>
+
+<h2 id="pipeline">Pipeline</h2>
+
+<ol>
+  <li><strong>Retarget.</strong> A human hand–object demonstration of grasping and pouring from a cup is retargeted to the robot hand with OmniRetarget [1], which keeps hand–object contacts and avoids penetration.</li>
+  <li><strong>Stage I: track the demo.</strong> An RL policy learns to reproduce the retargeted motion in simulation. Over several iterations, the grasp went from the thumb passing through the cup, to a two-finger pinch that dropped it, to a stable five-finger grasp and pour.</li>
+  <li><strong>Stage II: adapt to new goals.</strong> Following AdaDex [2], the policy is conditioned on object-pose goals, so the same skill can follow goals the demo never showed.</li>
+  <li><strong>Add the arm.</strong> The hand is mounted on a YAM arm in MuJoCo with the real motor limits, and the arm-plus-hand policy is trained to track moving goals.</li>
+</ol>
+
+<div class="media-row">
+    <div class="media-col">
+        <figure class="media"><video preload="metadata" playsinline="" autoplay="" muted="" loop=""><source src="/assets/video/dex_yam_moving_goal.mp4" type="video/mp4" /><a href="/assets/video/dex_yam_moving_goal.mp4">Download the video</a></video></figure>
+    </div>
+</div>
+<div class="caption">
+    Stage II on the YAM arm: following a moving goal.
+</div>
+
+<div class="media-row">
+    <div class="media-col">
+        <figure class="media"><video preload="metadata" playsinline="" autoplay="" muted="" loop=""><source src="/assets/video/dex_yam_goal_shapes.mp4" type="video/mp4" /><a href="/assets/video/dex_yam_goal_shapes.mp4">Download the video</a></video></figure>
+    </div>
+</div>
+<div class="caption">
+    Stage II on the YAM arm: figure-8, helix, wave and pour goals.
+</div>
+
+<h2 id="references">References</h2>
+
+<ol>
+  <li>L. Yang, X. Huang, Z. Wu, et al. <a href="https://arxiv.org/abs/2509.26633">OmniRetarget: Interaction-Preserving Data Generation for Humanoid Whole-Body Loco-Manipulation and Scene Interaction</a>. arXiv:2509.26633, 2025.</li>
+  <li>Y. Kuang, J. Wang, Y. Sun, Y. Ye, S. Park, U. Iqbal, K. Fragkiadaki, S. Tulsiani. <a href="https://yuxuank.com/AdaDex/">Learning Adaptable Dexterous Skills via Hybrid Dexterous Mimicking</a> (AdaDex). 2026.</li>
+  <li>Y. Feng, N. Leung, J. Wang, L. Yang, H. Qi, P. Culbertson. <a href="https://arxiv.org/abs/2607.11874">A Minimalist Retargeting-Guided Reinforcement Learning Recipe for Dexterous Manipulation</a> (REGRIND). arXiv:2607.11874, 2026.</li>
+</ol>
+
+</article>
+
+      </div>
+    </main>
+  </body>
+</html>
